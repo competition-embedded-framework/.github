@@ -2,8 +2,10 @@
 
 **English** · [Português](#português)
 
-Open-source work on **embedded electronics for student competition vehicles**: Baja SAE, Formula SAE
-and Formula Student. It comes from the undergraduate thesis *"Development and application of a design
+Open-source work on **embedded electronics for student competition teams**: Baja SAE, Formula SAE,
+Formula Student, drones, rockets and robots. Website:
+**[competition-embedded-framework.github.io](https://competition-embedded-framework.github.io/)**
+([install guide](https://competition-embedded-framework.github.io/install/)). It comes from the undergraduate thesis *"Development and application of a design
 framework for embedded electronic systems in competition vehicles"* (Escola Politécnica, University of
 São Paulo, 2026).
 
@@ -20,8 +22,10 @@ Authors: Calebe Mignella Gutirrez ([CalebeMG](https://github.com/CalebeMG)) and 
 
 ## Português
 
-Trabalho de código aberto sobre **eletrônica embarcada em veículos de competição universitária**: Baja
-SAE Brasil, Fórmula SAE e Formula Student. Vem do Trabalho de Formatura *"Desenvolvimento e aplicação
+Trabalho de código aberto sobre **eletrônica embarcada para equipes de competição universitárias**: Baja
+SAE Brasil, Fórmula SAE, Formula Student, drones, foguetes e robôs. Site:
+**[competition-embedded-framework.github.io/pt](https://competition-embedded-framework.github.io/pt/)**
+([guia de instalação](https://competition-embedded-framework.github.io/pt/instalar/)). Vem do Trabalho de Formatura *"Desenvolvimento e aplicação
 de um framework de projeto para sistemas eletrônicos embarcados em veículos de competição"* (Escola
 Politécnica da USP, 2026).
 
